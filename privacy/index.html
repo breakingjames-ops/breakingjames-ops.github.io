@@ -20,17 +20,23 @@
   </header>
   <main class="wrap" id="main">
     <h1>Privacy Policy</h1>
-    <p class="lead">This policy covers the Domsic Family OS Calendar connection to Google Calendar and Google Docs.</p>
+    <p class="lead">This policy covers the Domsic Family OS Calendar connection to Google and the optional chores and meal planning features.</p>
 
     <section aria-labelledby="data">
       <h2 id="data">What the reader accesses</h2>
       <p>With the Google account owner’s consent, the desktop reader uses <code>calendar.readonly</code> to read approved calendars. It uses event information such as titles, dates, times, and status to prepare and check the household schedule. It uses <code>documents.readonly</code> to read the designated schedule reference in Google Docs and check the dates used for the countdown. The app uses these two read-only permissions for the schedule and countdown.</p>
+      <ul>
+        <li>With separate approval, Chores uses <code>documents.readonly</code> to read one approved roster and check the matching document revision, assignments, and current approval.</li>
+        <li>With separate approval, Meals uses <code>spreadsheets.readonly</code> to read the approved tabs of one workbook. The reader uses the approved lunch and dinner fields to build the household's meal display.</li>
+        <li>Those features use <code>drive.metadata.readonly</code> to check the signed-in account, identify the approved files, and verify ownership, applicable sharing roles, and matching versions during the source read.</li>
+      </ul>
+      <p>Google’s read-only permissions can cover more files than Family OS uses. The reader restricts these features to the approved Google sources. It makes no changes to Google files.</p>
     </section>
 
     <section aria-labelledby="storage">
       <h2 id="storage">Processing, storage, and sharing</h2>
       <p>The desktop reader processes the source material on the household’s computer. It stores the offline Google authorization encrypted under the Windows account that runs the reader. Local operational receipts record refresh status and timing.</p>
-      <p>Family OS limits the protected calendar and countdown display to fields approved for the household audience. Its hosting and access-control provider processes the approved display data as needed to serve that view. Display records have a freshness limit and are replaced when a newer approved snapshot is published.</p>
+      <p>Family OS limits the protected display to fields approved for the household audience. Its hosting and access-control provider processes those fields as needed to serve that view. For chores and meals, the display contains approved assignments and choices and the information needed to show whether they are current. Google credentials, source file identifiers, file owners’ email addresses, and private source notes are kept off the display. Display records have a freshness limit and are replaced when a newer approved snapshot is published.</p>
       <p>Family OS does not sell Google user data or use it for advertising. Its use and transfer of Google user data follow the Limited Use requirements in the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.</p>
     </section>
 
